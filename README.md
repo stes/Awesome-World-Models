@@ -719,6 +719,7 @@ Social Science:
 * **Utilizing World Models**: "Utilizing World Models for Adaptively Covariate Acquisition Under Limited Budget for Causal Decision Making Problem". [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/group?id=ICLR.cc/2025/Workshop/World_Models#tab-accept) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sites.google.com/view/worldmodel-iclr2025/accepted-papers)
 <!-- end inserted -->
 - **30,000 Hours of Ego-centric Video**: "What 30,000 Hours of Ego-centric Video Does Not Teach". [![arXiv](https://img.shields.io/badge/arXiv-2610.12464-b31b1b.svg)](https://arxiv.org/abs/2610.12464) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://fidelity-gap.github.io/)
+- **Understanding the Limits of Latent World Models** [![arXiv](https://img.shields.io/badge/arXiv-2610.37588-b31b1b.svg)](https://arxiv.org/abs/2610.37588) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://worldmodels.science/analysis) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/dynamical-inference/faithful-world-models)
 - **Counterfactual World Models**: "Counterfactual World Models: JEPAs That Reason About \"What If\"". [![arXiv](https://img.shields.io/badge/arXiv-2611.24778-b31b1b.svg)](https://arxiv.org/abs/2611.24778) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/galilai-group/counterfactual-WM)
 
 ## General Approaches to World Models
@@ -1066,6 +1067,7 @@ While learning in the observation space (pixel, 3D mesh, language, etc.) is a co
 - [⭐️] **DINO-Foresight**, "DINO-Foresight: Looking into the Future with DINO
 ". [![arXiv](https://img.shields.io/badge/arXiv-2412.11673-b31b1b.svg)](https://arxiv.org/abs/2412.11673) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/Sta8is/DINO-Foresight)
 - **AWM**, "Learning Abstract World Models with a Group-Structured Latent Space". [![arXiv](https://img.shields.io/badge/arXiv-2506.01529-b31b1b.svg)](https://arxiv.org/abs/2506.01529)
+- **world2vec**: "world2vec: Mechanistic world models through latent dynamics learning". [![arXiv](https://img.shields.io/badge/arXiv-2610.40637-b31b1b.svg)](https://arxiv.org/abs/2610.40637) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://worldmodels.science/world2vec) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/dynamical-inference/world2vec)
 
 JEPA is a special kind of learning in latent space, where the loss is put on the latent space, and the encoder & predictor are co-trained. However, the usage of JEPA is not only in world models (e.g. V-JEPA2-AC), but also representation learning (e.g. I-JEPA, V-JEPA), we provide representative works from both perspectives below.
 - [⭐️] **I-JEPA**,"Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture". [![arXiv](https://img.shields.io/badge/arXiv-2301.08243-b31b1b.svg)](https://arxiv.org/abs/2301.08243)
